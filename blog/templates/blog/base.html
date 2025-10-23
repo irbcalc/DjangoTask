@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quotes App</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-900 min-h-screen flex flex-col">
+    <nav class="bg-blue-600 text-white p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between">
+            <h1 class="text-xl font-bold">🎬 Quotes App</h1>
+            <div class="space-x-4">
+                <a href="{% url 'home' %}" class="hover:underline">Главная</a>
+                <a href="{% url 'add_quote' %}" class="hover:underline">Добавить цитату</a>
+                <a href="{% url 'top_quotes' %}" class="hover:underline">Топ-10</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-1 container mx-auto p-6">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="bg-gray-200 text-center p-4 mt-6">
+        <p>© 2025 Quotes App — тестовое задание Python-стажера</p>
+    </footer>
+</body>
+</html>
+

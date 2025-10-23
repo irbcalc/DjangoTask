@@ -1,0 +1,80 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f7f7f9;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    margin: 0 10px;
+}
+
+header a:hover {
+    color: #007bff;
+}
+
+main {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.quote-card {
+    background: white;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.text {
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+.author, .source {
+    color: #555;
+    margin: 5px 0;
+}
+
+.likes {
+    margin-top: 10px;
+    color: #e63946;
+    font-weight: bold;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+    color: #666;
+    font-size: 0.9em;
+}
